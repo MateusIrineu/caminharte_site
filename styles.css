@@ -1,0 +1,486 @@
+/* ==========================================================================
+   CaminhArte.IFRN — Caminhadas Históricas de Natal
+   Página Web Protótipo (HTML + CSS) baseada no modelo de referência
+   ========================================================================== */
+
+:root {
+  --navy: #1B304D;
+  --navy-deep: #15253B;
+  --gold: #C89438;
+  --gold-hover: #B58127;
+  --brown-pill: #7A582C;
+  --text-main: #2A3544;
+  --text-muted: #4C5A6B;
+  --bg-page: #FFFFFF;
+  --border-soft: #E5E9EF;
+  --shadow-card: 0 12px 28px rgba(27, 48, 77, 0.10);
+  --shadow-portrait: 0 14px 28px rgba(17, 29, 46, 0.22);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--text-main);
+  background: var(--bg-page);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  background: #FFFFFF;
+  border-bottom: 1px solid #EAECEF;
+  box-shadow: 0 3px 14px rgba(27, 48, 77, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.nav-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 8px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.brand-logo {
+  height: 54px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.brand-icon {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.12;
+}
+
+.brand-title,
+.brand-sub {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  font-size: 16.5px;
+  color: var(--navy);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--navy);
+  padding: 6px 2px;
+  border-bottom: 2.5px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--navy-deep);
+  border-bottom-color: var(--gold);
+}
+
+/* ---------- Main Wrapper & Decorative Line Art ---------- */
+.page-wrapper {
+  position: relative;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 24px 48px;
+}
+
+.deco {
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.deco-waves-left {
+  top: 115px;
+  left: -10px;
+  width: 240px;
+}
+
+.deco-sun-right {
+  top: 2px;
+  right: 118px;
+  width: 118px;
+}
+
+.deco-waves-right {
+  top: 240px;
+  right: 145px;
+  width: 145px;
+}
+
+.deco-waves-mid-left {
+  top: 370px;
+  left: 155px;
+  width: 82px;
+}
+
+/* ---------- Hero Section (Figura Histórica) ---------- */
+.hero-section {
+  position: relative;
+  z-index: 2;
+  max-width: 840px;
+  margin: 0 auto 24px;
+  display: grid;
+  grid-template-columns: 378px 1fr;
+  align-items: center;
+  gap: 32px;
+}
+
+.portrait-card {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: var(--shadow-portrait);
+  background: #1A1A1A;
+  height: 232px;
+}
+
+.portrait-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+.portrait-overlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 28px 20px 16px;
+  background: linear-gradient(to top, rgba(10, 12, 16, 0.92) 15%, rgba(10, 12, 16, 0.55) 65%, transparent 100%);
+  color: #FFFFFF;
+}
+
+.portrait-overlay h1 {
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.2px;
+  margin-bottom: 3px;
+}
+
+.portrait-overlay p {
+  font-size: 14.5px;
+  color: #E8EDF2;
+}
+
+.bio-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-top: 12px;
+}
+
+.bio-text {
+  font-size: 15.8px;
+  line-height: 1.52;
+  color: var(--text-main);
+}
+
+/* ---------- Buttons ---------- */
+.btn-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 22px;
+  border-radius: 999px;
+  font-size: 14.5px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background: #FFFFFF;
+  color: var(--navy);
+  border: 1.5px solid #C8CFD8;
+  box-shadow: 0 3px 10px rgba(27, 48, 77, 0.08);
+}
+
+.btn-outline:hover {
+  border-color: var(--navy);
+}
+
+.btn-gold {
+  background: linear-gradient(180deg, #D09D42 0%, #BD862C 100%);
+  color: #FFFFFF;
+  border: 1.5px solid #B9832A;
+  box-shadow: 0 5px 14px rgba(190, 134, 44, 0.30);
+}
+
+.btn-gold:hover {
+  background: var(--gold-hover);
+}
+
+/* ---------- Heritage Section (Patrimônios Relacionados) ---------- */
+.heritage-section {
+  position: relative;
+  z-index: 2;
+  max-width: 840px;
+  margin: 0 auto 44px;
+}
+
+.section-heading {
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 14px;
+}
+
+.section-heading.small {
+  font-size: 21px;
+  margin-bottom: 20px;
+}
+
+.heritage-card {
+  background: #FFFFFF;
+  border-radius: 16px;
+  border: 1px solid var(--border-soft);
+  box-shadow: var(--shadow-card);
+  padding: 12px 14px 14px;
+}
+
+.comparison-frame {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  height: 242px;
+  background: #DDE6F0;
+}
+
+.comparison-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+  height: 100%;
+  transition: grid-template-columns 0.35s ease;
+}
+
+.photo-pane {
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+}
+
+.photo-pane img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.split-divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 3px;
+  background: #FFFFFF;
+  transform: translateX(-50%);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.25);
+  z-index: 3;
+}
+
+.badge-top {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.96);
+  color: var(--navy);
+  font-size: 13.5px;
+  font-weight: 700;
+  padding: 5px 16px;
+  border-radius: 999px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.16);
+  z-index: 5;
+}
+
+.split-handle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2px solid #FFFFFF;
+  background: rgba(255, 255, 255, 0.96);
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.24);
+  cursor: pointer;
+  z-index: 5;
+}
+
+.badge-corner {
+  position: absolute;
+  bottom: 10px;
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #FFFFFF;
+  z-index: 4;
+}
+
+.badge-past {
+  left: 12px;
+  background: rgba(114, 79, 36, 0.92);
+}
+
+.badge-now {
+  right: 12px;
+  background: rgba(27, 48, 77, 0.92);
+}
+
+.heritage-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 6px 0;
+}
+
+.heritage-caption {
+  font-size: 13.5px;
+  color: var(--text-main);
+  max-width: 445px;
+  line-height: 1.42;
+}
+
+.heritage-caption strong {
+  color: var(--navy-deep);
+}
+
+.btn-group.compact {
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 10px;
+}
+
+.btn-group.compact .btn {
+  padding: 8px 15px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+/* ---------- Below-the-fold Extra Section ---------- */
+.more-section {
+  position: relative;
+  z-index: 2;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.mini-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.mini-card {
+  background: #F9FBFD;
+  border: 1px solid var(--border-soft);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.mini-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--gold-hover);
+  background: #F8EFE0;
+  padding: 3px 9px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.mini-card h3 {
+  font-family: Georgia, serif;
+  font-size: 16px;
+  color: var(--navy);
+  margin-bottom: 4px;
+}
+
+.mini-building {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--navy-deep);
+  margin-bottom: 6px;
+}
+
+.mini-desc {
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  text-align: center;
+  padding: 18px 16px;
+  font-size: 13px;
+  color: var(--text-muted);
+  border-top: 1px solid #EAECEF;
+  background: #F9FBFD;
+}
+
+/* ---------- Responsividade ---------- */
+@media (max-width: 820px) {
+  .nav-inner { flex-direction: column; padding: 12px 16px; }
+  .nav-links { flex-wrap: wrap; justify-content: center; gap: 14px; }
+  .hero-section { grid-template-columns: 1fr; }
+  .heritage-footer { flex-direction: column; align-items: flex-start; }
+  .mini-grid { grid-template-columns: 1fr; }
+}

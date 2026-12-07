@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CaminhArte.IFRN — Figuras Históricas e Patrimônios de Natal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Cabeçalho de Navegação -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#topo" class="brand" aria-label="CaminhArte — Patrimônio e Arte Potiguar">
+        <img src="assets/logo_caminharte.png" alt="CaminhArte — Patrimônio e Arte Potiguar" class="brand-logo" />
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#topo">Início</a>
+        <a href="#roteiros">Roteiros</a>
+        <a href="#patrimonios">História</a>
+        <a href="#figura" class="active">Figuras Históricas</a>
+        <a href="#outros">Agenda</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="topo" class="page-wrapper">
+    <!-- Decorações sutis inspiradas no mar e sol de Natal -->
+    <svg class="deco deco-waves-left" viewBox="0 0 260 110" fill="none" aria-hidden="true">
+      <path d="M-10 35C25 18 55 18 90 35C125 52 155 52 190 35C215 23 235 20 258 28" stroke="#D3E0EC" stroke-width="2" stroke-linecap="round"/>
+      <path d="M-10 56C25 39 55 39 90 56C125 73 155 73 190 56C215 44 235 41 258 49" stroke="#D3E0EC" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M-10 78C25 61 55 61 90 78C125 95 155 95 190 78C215 66 235 63 258 71" stroke="#D3E0EC" stroke-width="1.5" stroke-linecap="round"/>
+    </svg>
+
+    <svg class="deco deco-sun-right" viewBox="0 0 130 95" fill="none" aria-hidden="true">
+      <circle cx="88" cy="40" r="14" stroke="#D6B57A" stroke-width="1.6"/>
+      <path d="M88 14V20M88 60V66M62 40H68M108 40H114M70 22L74 26M102 54L106 58M106 22L102 26M74 54L70 58" stroke="#D6B57A" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M6 52C20 44 32 44 46 52C60 60 72 60 88 52" stroke="#D6B57A" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M12 63C26 55 38 55 52 63C66 71 78 71 94 63" stroke="#D6B57A" stroke-width="1.3" stroke-linecap="round"/>
+    </svg>
+
+    <svg class="deco deco-waves-right" viewBox="0 0 150 50" fill="none" aria-hidden="true">
+      <path d="M5 14C17 6 29 6 41 14C53 22 65 22 77 14C89 6 101 6 113 14C125 22 137 22 146 15" stroke="#D6B57A" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M5 27C17 19 29 19 41 27C53 35 65 35 77 27C89 19 101 19 113 27C125 35 137 35 146 28" stroke="#D6B57A" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M5 40C17 32 29 32 41 40C53 48 65 48 77 40C89 32 101 32 113 40C125 48 137 48 146 41" stroke="#D6B57A" stroke-width="1.3" stroke-linecap="round"/>
+    </svg>
+
+    <svg class="deco deco-waves-mid-left" viewBox="0 0 90 44" fill="none" aria-hidden="true">
+      <path d="M4 12C14 6 24 6 34 12C44 18 54 18 64 12C74 6 80 6 86 11" stroke="#D6B57A" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M4 23C14 17 24 17 34 23C44 29 54 29 64 23C74 17 80 17 86 22" stroke="#D6B57A" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M4 34C14 28 24 28 34 34C44 40 54 40 64 34C74 28 80 28 86 33" stroke="#D6B57A" stroke-width="1.3" stroke-linecap="round"/>
+    </svg>
+
+    <!-- Seção Principal: Figura Histórica -->
+    <section id="figura" class="hero-section">
+      <article class="portrait-card">
+        <img src="assets/cascudo.jpg" alt="Retrato de Luís da Câmara Cascudo em sua biblioteca" class="portrait-img" />
+        <div class="portrait-overlay">
+          <h1>Luís da Câmara Cascudo</h1>
+          <p>O maior folclorista do Brasil (1898–1986)</p>
+        </div>
+      </article>
+
+      <div class="bio-column">
+        <p class="bio-text">
+          Nascido em Natal, Cascudo dedicou sua vida a registrar a rica tradição oral,
+          o folclore e a história potiguar. Suas caminhadas e conversas pelas ruas de
+          Natal moldaram obras fundamentais para a cultura brasileira.
+        </p>
+        <div class="btn-group">
+          <a href="#outros" class="btn btn-outline">Saiba Mais</a>
+          <a href="#patrimonios" class="btn btn-gold">Ver Roteiro que passa aqui</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção: Patrimônios Relacionados -->
+    <section id="patrimonios" class="heritage-section">
+      <h2 class="section-heading">Patrimônios Relacionados</h2>
+
+      <article class="heritage-card">
+        <div class="comparison-frame" id="comparisonFrame">
+          <span class="badge-top">Antes e Depois</span>
+
+          <div class="comparison-grid">
+            <div class="photo-pane">
+              <img src="assets/teatro_passado.jpg" alt="Teatro Alberto Maranhão nos anos 1920" />
+              <span class="badge-corner badge-past">Passado (Anos 1920)</span>
+            </div>
+            <div class="photo-pane">
+              <img src="assets/teatro_hoje.jpg" alt="Teatro Alberto Maranhão atualmente" />
+              <span class="badge-corner badge-now">Hoje</span>
+            </div>
+          </div>
+
+          <div class="split-divider" aria-hidden="true"></div>
+          <button type="button" class="split-handle" id="toggleCompare" title="Alternar destaque Antes e Depois" aria-label="Comparar antes e depois">
+            <span>&lsaquo; &rsaquo;</span>
+          </button>
+        </div>
+
+        <div class="heritage-footer" id="roteiros">
+          <p class="heritage-caption">
+            <strong>Teatro Alberto Maranhão:</strong> Um dos palcos mais frequentados por
+            Cascudo e cenário de grandes encontros culturais na Ribeira.
+          </p>
+          <div class="btn-group compact">
+            <a href="#outros" class="btn btn-outline">Saiba Mais</a>
+            <a href="#contato" class="btn btn-gold">Ver Roteiro que passa aqui</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Catálogo Complementar (abaixo da dobra para demonstração ao vivo) -->
+    <section id="outros" class="more-section">
+      <h2 class="section-heading small">Outras Conexões em Natal/RN</h2>
+      <div class="mini-grid">
+        <article class="mini-card">
+          <span class="mini-tag">Cidade Alta</span>
+          <h3>Felipe Camarão</h3>
+          <p class="mini-building">Palácio Felipe Camarão</p>
+          <p class="mini-desc">Líder indígena potiguar homenageado na sede histórica da Prefeitura do Natal.</p>
+        </article>
+        <article class="mini-card">
+          <span class="mini-tag">Ribeira</span>
+          <h3>Alberto Maranhão</h3>
+          <p class="mini-building">Teatro Alberto Maranhão</p>
+          <p class="mini-desc">Ex-governador que modernizou Natal e inaugurou o teatro símbolo do estado em 1904.</p>
+        </article>
+        <article class="mini-card">
+          <span class="mini-tag">Ribeira</span>
+          <h3>Viúva Machado</h3>
+          <p class="mini-building">Casarões Históricos da Ribeira</p>
+          <p class="mini-desc">Personagem da memória social natalense pesquisada pelo Projeto CaminhArte.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contato" class="site-footer">
+    <p><strong>CaminhArte.IFRN</strong> • Projeto de Extensão — IFRN (Natal/RN) • @caminharte.ifrn</p>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('toggleCompare');
+    const grid = document.querySelector('.comparison-grid');
+    let state = 0;
+    btn.addEventListener('click', () => {
+      state = (state + 1) % 3;
+      if (state === 0) grid.style.gridTemplateColumns = '1fr 1fr';
+      else if (state === 1) grid.style.gridTemplateColumns = '1.5fr 0.5fr';
+      else grid.style.gridTemplateColumns = '0.5fr 1.5fr';
+    });
+  </script>
+</body>
+</html>
